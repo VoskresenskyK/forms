@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+
+.btn-popover {
+  display: inline-block;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+  
+  
+  padding: 1rem 2rem; 
+  font-size: 1.25rem;
+  border-radius: 0.3rem;
+  
+  
+  background-color: #dc3545; /* Тот самый красный */
+  border: 1px solid #dc3545;
+  
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+
+.btn-popover:hover {
+  background-color: #bb2d3b;
+  border-color: #b02a37;
+}
+
+
+.btn-popover:active {
+  background-color: #b02a37;
+  border-color: #a52834;
+}
+
+
+.popover {
+  position: absolute;
+  width: 276px;
+  background-color: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 0.3rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.175);
+  z-index: 1000;
+}
+
+.popover-header {
+  padding: 0.5rem 0.75rem;
+  margin: 0;
+  font-size: 1rem;
+  background-color: #f7f7f7;
+  border-bottom: 1px solid #ebebeb;
+  font-weight: bold;
+}
+
+.popover-body {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+}
+
+
+.popover .arrow {
+  position: absolute;
+  bottom: -0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 0.5rem solid transparent;
+  border-right: 0.5rem solid transparent;
+  border-top: 0.5rem solid rgba(0, 0, 0, 0.2);
+}
+
+.popover .arrow::after {
+  content: "";
+  position: absolute;
+  bottom: 1px;
+  left: -0.5rem;
+  border-left: 0.5rem solid transparent;
+  border-right: 0.5rem solid transparent;
+  border-top: 0.5rem solid #fff;
+}
